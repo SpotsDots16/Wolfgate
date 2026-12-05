@@ -24,7 +24,6 @@ public sealed class TradeContrabandDropTest
     private const string Contraband = "WGTradeGoodContraband";
 
     [Test]
-    [Obsolete]
     public async Task OnlyTheDropBuysContraband()
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = false });
